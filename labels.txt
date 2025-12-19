@@ -1,0 +1,10 @@
+0 Coconut Oil
+1 Sunflower Seed Oil
+2 Sesame Oil
+3 Peanut Oil
+4 Grape Seed Oil
+5 Walnut Oil
+6 Pumpkin Seed Oil
+7 Ghee Oil
+8 Avocado Oil
+9 Extra Virgin Olive Oil
